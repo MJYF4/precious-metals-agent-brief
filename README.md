@@ -23,16 +23,24 @@ This is a work sample for a Grok for Builders application. English throughout.
 
 ## How to view it
 
-Static HTML/CSS/JS. No application build. GitHub Pages is intended from the `main` branch, repository **root**, and is also deployed by `.github/workflows/pages.yml`.
+Static HTML/CSS/JS. No application build. GitHub Pages is meant to be served from the `main` branch, repository **root**.
 
-- Public URL: https://mjyf4.github.io/precious-metals-agent-brief/
+- Intended public URL: https://mjyf4.github.io/precious-metals-agent-brief/
 - Or open `index.html` locally after cloning.
 
-If that URL is 404, enable Pages in the GitHub UI (the API token used to publish this repo cannot write Pages settings):
+### Enable GitHub Pages (owner, one-time)
 
-1. Open [Settings → Pages](https://github.com/MJYF4/precious-metals-agent-brief/settings/pages).
-2. Under **Build and deployment → Source**, choose **GitHub Actions**, or **Deploy from a branch**.
-3. If deploying from a branch: **Branch** `main`, folder `/ (root)`, then **Save**.
+The tokens available to publish this repo **cannot write Pages settings** (`POST /repos/.../pages` returns `403 Resource not accessible by integration`). A logged-in owner with admin access needs to turn Pages on once. After that, every push to `main` publishes the root files.
+
+1. Open the repository: https://github.com/MJYF4/precious-metals-agent-brief
+2. Click **Settings**.
+3. In the left sidebar, under **Code, planning, and automation**, click **Pages**.
+4. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+5. Set **Branch** to `main` and the folder to `/ (root)`.
+6. Click **Save**.
+7. Wait one to two minutes, then open https://mjyf4.github.io/precious-metals-agent-brief/ while logged out. You should see this brief, not a GitHub login wall.
+
+Prerequisite: the GitHub account must have a [verified email](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-personal-account-on-github/managing-email-preferences/verifying-your-email-address).
 
 ## Disclaimer
 
