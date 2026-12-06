@@ -23,10 +23,16 @@ This is a work sample for a Grok for Builders application. English throughout.
 
 ## How to view it
 
-No build step. GitHub Pages is served from the `main` branch, repository **root**.
+Static HTML/CSS/JS. No application build. GitHub Pages is intended from the `main` branch, repository **root**, and is also deployed by `.github/workflows/pages.yml`.
 
 - Public URL: https://mjyf4.github.io/precious-metals-agent-brief/
 - Or open `index.html` locally after cloning.
+
+If that URL is 404, enable Pages in the GitHub UI (the API token used to publish this repo cannot write Pages settings):
+
+1. Open [Settings → Pages](https://github.com/MJYF4/precious-metals-agent-brief/settings/pages).
+2. Under **Build and deployment → Source**, choose **GitHub Actions**, or **Deploy from a branch**.
+3. If deploying from a branch: **Branch** `main`, folder `/ (root)`, then **Save**.
 
 ## Disclaimer
 
