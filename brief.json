@@ -1,0 +1,176 @@
+{
+  "brief_id": "pm-agent-brief-2026-12-01-1000et",
+  "title": "Precious metals agent brief — 1 December 2026, 10:00 ET window",
+  "kind": "public-data sample for agent consumption",
+  "disclaimer": "Not investment advice. Not an official ISM, BLS, or Census product. Not a trading signal and not a live market product. This sample does not include a live gold, silver, dollar-index, or Fed-funds-probability series.",
+  "window": {
+    "clock_time_et": "2026-12-01T10:00:00-05:00",
+    "clock_time_beijing": "2026-12-01T23:00:00+08:00",
+    "note": "Three distinct official U.S. releases published at the same clock time. They are not one combined print."
+  },
+  "verified_at_utc": "2026-12-06T02:40:00Z",
+  "omitted_prints": {
+    "live_xau_xag": "Omitted — no independently verified live gold or silver price print from an official public page at publication of this sample.",
+    "dollar_index": "Omitted — no independently verified DXY print from an official public page.",
+    "fed_probabilities": "Omitted — no independently verified CME FedWatch or similar probability figure; Reuters coverage of these releases is linked as media interpretation only."
+  },
+  "synthesis": "From the same 10:00 ET window on 1 December 2026, three separate official releases landed together: ISM’s November Manufacturing PMI (still expanding at 55.4), BLS JOLTS for October (openings 7,739,000; official language ‘little changed’), and Census construction spending for October (SAAR $2,215.7 billion, +1.7% m/m). For gold and silver the material tension is labor resilience and still-positive activity versus still-elevated factory input prices — a mix that typically argues against an easy-policy impulse (a qualitative headwind for non-yielding bullion via real rates and the dollar) while keeping an inflation-hedge bid in the metals narrative. This sample does not include live XAU/XAG, DXY, or Fed-probability prints.",
+  "releases": [
+    {
+      "id": "ism-manufacturing-pmi-2026-11",
+      "agency": "Institute for Supply Management",
+      "title": "Manufacturing PMI at 55.4%; November 2026 ISM Manufacturing PMI Report",
+      "reference_period": "November 2026",
+      "released_at": "2026-12-01T10:00:00-05:00",
+      "headline": {
+        "name": "Manufacturing PMI",
+        "value": 55.4,
+        "unit": "index",
+        "previous": { "value": 55.5, "period": "October 2026" },
+        "direction_official": "Growing, slower; 11th consecutive month of manufacturing expansion"
+      },
+      "components": [
+        { "name": "New Orders", "value": 56.9, "previous": 55.5 },
+        { "name": "Production", "value": 54.8, "previous": 59.0 },
+        { "name": "Employment", "value": 54.2, "previous": 52.4 },
+        { "name": "Prices", "value": 70.2, "previous": 75.2 },
+        { "name": "Supplier Deliveries", "value": 60.2, "previous": 59.1 }
+      ],
+      "named_polls_not_official": [
+        {
+          "poll": "Reuters",
+          "field": "Manufacturing PMI",
+          "forecast": 55.0,
+          "url": "https://www.investing.com/news/economy-news/strong-demand-keeps-us-manufacturing-pmi-near-fouryear-high-in-november-5059046"
+        }
+      ],
+      "official_sources": [
+        {
+          "label": "PR Newswire (ISM November 2026 report text)",
+          "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html"
+        },
+        {
+          "label": "ISM Report on Business hub",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+        }
+      ],
+      "media": [
+        {
+          "outlet": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/strong-demand-keeps-us-manufacturing-pmi-near-fouryear-high-in-november-5059046"
+        },
+        {
+          "outlet": "CNBC (same article also covers JOLTS)",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "bls-jolts-2026-10",
+      "agency": "U.S. Bureau of Labor Statistics",
+      "title": "Job Openings and Labor Turnover — October 2026",
+      "release_id": "USDL-26-1744",
+      "reference_period": "October 2026",
+      "released_at": "2026-12-01T10:00:00-05:00",
+      "headline": {
+        "name": "Job openings",
+        "value": 7739000,
+        "display": "7,739,000",
+        "rate_percent": 4.6,
+        "previous": { "value": 7525000, "display": "7,525,000", "period": "September 2026, revised" },
+        "bls_language": "The number of job openings was little changed at 7.7 million in October."
+      },
+      "quits": {
+        "value": 3300000,
+        "display": "3,300,000",
+        "change": -134000,
+        "previous": { "value": 3434000, "display": "3,434,000" },
+        "rate_percent": 2.1,
+        "bls_language": "The number and rate of quits were little changed over the month at 3.3 million and 2.1 percent, respectively."
+      },
+      "named_polls_not_official": [
+        {
+          "poll": "Reuters",
+          "field": "Job openings",
+          "forecast": 7450000,
+          "display": "7.450 million",
+          "url": "https://www.investing.com/news/economy-news/us-job-openings-increase-to-highest-level-in-nearly-212-years-5059110"
+        },
+        {
+          "poll": "Dow Jones, via CNBC",
+          "field": "Job openings",
+          "forecast_approx": 7400000,
+          "display": "~7.4 million",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        }
+      ],
+      "media_divergence": {
+        "topic": "Quits change",
+        "official": "BLS Table 4: quits 3,300,000 in October versus 3,434,000 in September, change −134,000.",
+        "secondary": "CNBC wrote that quits ‘fell by nearly 200,000’. Keep the official BLS table and link both writeups."
+      },
+      "official_sources": [
+        {
+          "label": "BLS JOLTS news release",
+          "url": "https://www.bls.gov/news.release/jolts.htm"
+        }
+      ],
+      "media": [
+        {
+          "outlet": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/us-job-openings-increase-to-highest-level-in-nearly-212-years-5059110"
+        },
+        {
+          "outlet": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        }
+      ]
+    },
+    {
+      "id": "census-construction-spending-2026-10",
+      "agency": "U.S. Census Bureau",
+      "title": "Monthly Construction Spending, October 2026",
+      "release_id": "CB26-192",
+      "reference_period": "October 2026",
+      "released_at": "2026-12-01T10:00:00-05:00",
+      "headline": {
+        "name": "Total construction spending, SAAR",
+        "value_billions_usd": 2215.7,
+        "mom_percent": 1.7,
+        "mom_90ci_percent": 0.8,
+        "previous": { "value_billions_usd": 2179.7, "period": "September 2026, revised" },
+        "yoy_percent": -1.1,
+        "yoy_note": "Year-over-year 90% confidence interval (±1.3 percent) includes zero; Census marks the y/y change as not statistically significant."
+      },
+      "components": [
+        { "name": "Private", "value_billions_usd": 1665.4, "mom_percent": 2.1 },
+        { "name": "Residential (private)", "value_billions_usd": 864.9, "mom_percent": 3.1 },
+        { "name": "Public", "value_billions_usd": 550.3, "mom_percent": 0.4, "note": "90% CI (±1.5 percent) includes zero; not statistically significant." }
+      ],
+      "named_polls_not_official": [
+        {
+          "poll": "Reuters",
+          "field": "Construction spending m/m",
+          "forecast_percent": 0.7,
+          "url": "https://www.investing.com/news/economy-news/us-construction-spending-rebounds-in-october-as-home-renovations-rise-5059154"
+        }
+      ],
+      "official_sources": [
+        {
+          "label": "Census construction spending current release",
+          "url": "https://www.census.gov/construction/c30/current/index.html"
+        },
+        {
+          "label": "Census PDF release (CB26-192)",
+          "url": "https://www.census.gov/construction/c30/pdf/release.pdf"
+        }
+      ],
+      "media": [
+        {
+          "outlet": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/us-construction-spending-rebounds-in-october-as-home-renovations-rise-5059154"
+        }
+      ]
+    }
+  ]
+}
