@@ -25,7 +25,7 @@ This is a work sample for a Grok for Builders application. English throughout.
 
 Static HTML/CSS/JS. No application build. GitHub Pages is meant to be served from the `main` branch, repository **root**.
 
-- Intended public URL: https://mjyf4.github.io/precious-metals-agent-brief/
+- This sample is published at https://mjyf4.github.io/precious-metals-agent-brief/ (GitHub Pages from `main`, repository root).
 - Or open `index.html` locally after cloning.
 
 ### Enable GitHub Pages (owner, one-time)
